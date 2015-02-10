@@ -1,0 +1,11 @@
+{
+  "name": "duckboard",
+  "version": "0.1.0",
+  "description": "Minimal server-rendered dashboard framework with zero dependencies",
+  "main": "lib/server.js",
+  "scripts": {
+    "test": "node test/run.js",
+    "start": "node bin/duckboard.js"
+  },
+  "license": "MIT"
+}
