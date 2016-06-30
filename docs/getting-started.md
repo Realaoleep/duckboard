@@ -6,13 +6,3 @@
 
 ```js
 const { Duckboard } = require('duckboard');
-
-const app = new Duckboard();
-app.get('/', (req, res) => {
-  res.writeHead(200, { 'Content-Type': 'text/html' });
-  res.end('<h1>hello</h1>');
-});
-app.listen(8080);
-```
-
-Templates live in `lib/templates.js`, widgets in `lib/widgets.js`, themes in
