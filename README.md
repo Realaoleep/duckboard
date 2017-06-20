@@ -1,14 +1,14 @@
 # duckboard
 
-Minimal dashboard framework for Node. Server, router and templates - no
-dependencies beyond the standard library.
+**Minimal server-rendered dashboard framework with zero dependencies.**
+HTTP server, templates, widgets, themes, middleware, auth and a JSON API
+mode - all built on Node's standard library.
 
-```js
-const { Duckboard } = require('./lib/server');
-const app = new Duckboard();
-app.get('/', (req, res) => {
-  res.writeHead(200);
-  res.end('hello');
-});
-app.listen(8080);
+## Quick start
+
+```console
+$ npm install
+$ node bin/duckboard.js --port 8080
 ```
+
+See `docs/getting-started.md` and `examples/hello-dashboard/`.
