@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.0] - 2018-05-10
+- file-backed JSON store (lib/store.js)
+- examples: hello-dashboard walkthrough
+
 ## [1.0.0] - 2017-06-28
 - first stable: router, templates, server
 - widgets: numberCard + table
