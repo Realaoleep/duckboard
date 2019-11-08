@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.0] - 2019-11-08
+- middleware chain (lib/middleware.js)
+- themed CSS (lib/themes.js)
+- drop-in example updates
+
 ## [1.1.0] - 2018-05-10
 - file-backed JSON store (lib/store.js)
 - examples: hello-dashboard walkthrough
