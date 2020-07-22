@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] - 2020-07-22
+- session auth with scrypt passwords (lib/auth.js)
+- store saves to nested dirs, adds all()
+
 ## [2.0.0] - 2019-11-08
 - middleware chain (lib/middleware.js)
 - themed CSS (lib/themes.js)
