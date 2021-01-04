@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use duckboard, please cite it."
+title: duckboard
+type: software
+authors:
+  - given-names: Pranshul
