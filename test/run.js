@@ -27,3 +27,25 @@ for (const file of files) {
         });
       } catch (e) {
         if (!done) {
+          done = true;
+          fail += 1;
+          console.error('  FAIL', file, '-', name);
+          console.error('       ', e.message);
+        }
+      }
+    } else {
+      try {
+        fn();
+        pass += 1;
+        console.log('  ok', file, '-', name);
+      } catch (e) {
+        fail += 1;
+        console.error('  FAIL', file, '-', name);
+        console.error('       ', e.message);
+      }
+    }
+  }
+}
+
+console.log('\n' + pass + ' passed, ' + fail + ' failed');
+process.exit(fail ? 1 : 0);
