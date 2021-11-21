@@ -16,3 +16,15 @@ const app = new Duckboard({
 app.get('/', (req, res) => {
   const cards =
     numberCard('Uptime', '12d', { unit: 'days' }) +
+    table(['metric', 'value'], [['cpu', '12%'], ['mem', '1.2G']]);
+  res.writeHead(200, { 'Content-Type': 'text/html' });
+  res.end(
+    app.render('page', {
+      name: 'duckboard demo',
+      cards,
+      css: css('light'),
+    })
+  );
+});
+
+app.listen(8080);
