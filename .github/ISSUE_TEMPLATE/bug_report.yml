@@ -7,3 +7,12 @@ body:
     attributes:
       label: What happened?
     validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: duckboard version
+  - type: input
+    id: node
+    attributes:
+      label: Node version
