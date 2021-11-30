@@ -8,3 +8,10 @@ const { hashPassword, verifyPassword, requireSession } = require('duckboard/lib/
 
 // on signup
 const stored = hashPassword(password);
+
+// protect routes
+app.use(requireSession);
+```
+
+Sessions live in an in-memory map; restart clears them. Good enough for a
+dashboard behind a trusted network.
