@@ -12,3 +12,9 @@ module.exports = {
   'wrong password rejected': () => {
     const stored = hashPassword('hunter2');
     assert.equal(verifyPassword('wrong', stored), false);
+  },
+
+  'sessions are unique': () => {
+    assert.notEqual(makeSession('a'), makeSession('a'));
+  },
+};
