@@ -4,3 +4,7 @@ title: duckboard
 type: software
 authors:
   - given-names: Pranshul
+    alias: Realaoleep
+repository-code: "https://github.com/Realaoleep/duckboard"
+license: MIT
+date-released: "2021-05-14"
