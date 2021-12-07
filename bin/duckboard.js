@@ -16,3 +16,11 @@ const configPath = argValue('--config') || 'duckboard.json';
 const config = require(path.resolve(configPath));
 
 const app = new Duckboard({ templates: config.templates || {} });
+app.get('/', (req, res) => {
+  res.writeHead(200, { 'Content-Type': 'text/html' });
+  res.end(app.render('index', config.data || {}));
+});
+
+app.listen(port, () => {
+  console.log('duckboard listening on http://localhost:' + port);
+});
