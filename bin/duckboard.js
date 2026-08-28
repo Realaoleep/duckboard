@@ -3,6 +3,21 @@
 
 const path = require('path');
 const { Duckboard } = require('../lib/server');
+const { version } = require('../package.json');
+
+const BANNER = [
+  '        __',
+  '       /  \\__',
+  '      (  oo \\_',
+  '       \\__   \\_',
+  '          \\   \\_',
+  '          /  /  \\',
+  '         /  /    \\',
+  '        (__)(__)',
+  '',
+  '  Duckboard v' + version,
+  '  zero-dependency dashboards',
+].join('\n');
 
 const args = process.argv.slice(2);
 
@@ -21,6 +36,6 @@ app.get('/', (req, res) => {
   res.end(app.render('index', config.data || {}));
 });
 
-app.listen(port, () => {
-  console.log('duckboard listening on http://localhost:' + port);
-});
+console.log(BANNER);
+console.log('  listening on http://localhost:' + port);
+app.listen(port);
